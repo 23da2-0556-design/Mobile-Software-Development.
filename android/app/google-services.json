@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "676738282311",
+    "project_id": "style-sphere-260cb",
+    "storage_bucket": "style-sphere-260cb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:676738282311:android:b18d0b83d6afaab3b79262",
+        "android_client_info": {
+          "package_name": "com.example.style_sphere"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjao2oX3b54LauLYj0_0J0bBEI9kktgTo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
